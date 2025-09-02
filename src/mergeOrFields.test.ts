@@ -1,4 +1,4 @@
-import { ExpressionNode, OR } from "@rsql/ast";
+import { ExpressionNode } from "@rsql/ast";
 import { emit } from "@rsql/emitter";
 import { parse } from "@rsql/parser";
 

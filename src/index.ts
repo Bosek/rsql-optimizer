@@ -3,7 +3,7 @@ import { ExpressionNode } from "@rsql/ast";
 import { dedupeAndDeep, dedupeOrDeep } from "./dedupeGroups";
 import { normalizeAndGroup, normalizeOrGroup } from "./normalizeGroup";
 import { removeVerboseOperators } from "./removeVerboseOperators";
-import { createField, Field, FieldSchemas, FieldType } from "./utils";
+import { FieldSchemas } from "./utils";
 
 export const optimize = (
     node: ExpressionNode,
